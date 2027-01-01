@@ -1,0 +1,48 @@
+<a href="https://formeyou.xyz"><img src="assets/header.gif" width="100%" alt="Mykhailo, software developer"></a>
+
+I'm Mykhailo, a Computer Science graduate. I build mobile products end to end.
+
+<a href="https://formeyou.xyz"><picture><source media="(max-width: 600px)" srcset="assets/portfolio-mobile.gif"><img src="assets/portfolio.gif" width="50%" alt="Portfolio: formeyou.xyz"></picture></a><a href="https://www.linkedin.com/in/mykhailo-habor/"><picture><source media="(max-width: 600px)" srcset="assets/linkedin-mobile.gif"><img src="assets/linkedin.gif" width="50%" alt="LinkedIn"></picture></a>
+
+## Skills
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/skills-mobile.gif">
+  <img src="assets/skills.gif" width="100%" alt="Flutter, Dart, C#, Unity, Firebase, Node.js, PostgreSQL, Docker, algorithms and data structures">
+</picture>
+
+## Projects
+
+<a href="https://actii.space"><img src="assets/acti.gif" width="100%" alt="ACTI: the app's smiley blinks while the home, suggested activity and activity list screens slide past"></a>
+
+### ACTI
+
+AI activity finder that helps people break out of routine. It suggests something to do based on your interests, location and preferences, then lets you save activities and track progress, in several languages and offline.
+
+`Flutter` `Firebase` `AI` `PostgreSQL`
+
+**[Get it on Google Play](https://play.google.com/store/apps/details?id=app.formeyou.acti)** · **[Website](https://actii.space)**
+
+<br>
+
+<a href="https://taskmanger.digital"><img src="assets/abtmanager.gif" width="100%" alt="ABTManager: a check mark draws itself across the logo while the profile, events and calendar screens slide past"></a>
+
+### ABTManager
+
+Personal tasks, events, calendar and shared work in one app. Recurring schedules, cloud sync, and shared tasks with participant roles and individual subtasks. Currently in closed testing.
+
+`Flutter` `Dart` `Firebase` `PostgreSQL`
+
+**[Website](https://taskmanger.digital)**
+
+<br>
+
+<a href="https://www.youtube.com/watch?v=0raCr8CzEqo"><img src="assets/bc.gif" width="100%" alt="BC: a bus drives between the workers, admins and drivers stops while each role's screen slides into view"></a>
+
+### BC
+
+Workforce, transport and operations app for a staffing agency, on Web, Android and iOS. Workers see shifts, pay and their pickup stop, drivers get trips and passengers, admins run rotations, rates and commute routes. In active development.
+
+`Flutter` `Dart` `Node.js` `PostgreSQL`
+
+**[Watch the video](https://www.youtube.com/watch?v=0raCr8CzEqo)** · **[Source](https://github.com/F0RMEY0U/bcprof)**
