@@ -13,7 +13,7 @@ I'm Mykhailo, a Computer Science graduate. I build mobile products end to end.
 
 ## Projects
 
-<a href="https://actii.space"><img src="assets/acti.gif" width="100%" alt="ACTI: the app's smiley blinks while the home, suggested activity and activity list screens slide past"></a>
+<a><img src="assets/acti.gif" width="100%" alt="ACTI: the app's smiley blinks while the home, suggested activity and activity list screens slide past"></a>
 
 ### ACTI
 
@@ -25,7 +25,7 @@ AI activity finder that helps people break out of routine. It suggests something
 
 <br>
 
-<a href="https://taskmanger.digital"><img src="assets/abtmanager.gif" width="100%" alt="ABTManager: a check mark draws itself across the logo while the profile, events and calendar screens slide past"></a>
+<a><img src="assets/abtmanager.gif" width="100%" alt="ABTManager: a check mark draws itself across the logo while the profile, events and calendar screens slide past"></a>
 
 ### ABTManager
 
@@ -37,7 +37,7 @@ Personal tasks, events, calendar and shared work in one app. Recurring schedules
 
 <br>
 
-<a href="https://www.youtube.com/watch?v=0raCr8CzEqo"><img src="assets/bc.gif" width="100%" alt="BC: a bus drives between the workers, admins and drivers stops while each role's screen slides into view"></a>
+<a><img src="assets/bc.gif" width="100%" alt="BC: a bus drives between the workers, admins and drivers stops while each role's screen slides into view"></a>
 
 ### BC
 
