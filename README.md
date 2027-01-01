@@ -8,7 +8,7 @@ I'm Mykhailo, a Computer Science graduate. I build mobile products end to end.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/skills-mobile.gif">
-  <img src="assets/skills.gif" width="100%" alt="Flutter, Dart, C#, Unity, Firebase, Node.js, PostgreSQL, Docker, algorithms and data structures">
+  <img src="assets/skills.gif" width="100%" alt="Flutter, Dart, C#, Unity, Firebase, Node.js, PostgreSQL, Docker, algorithms, data structures, system design, AI engineering and prompt engineering">
 </picture>
 
 ## Projects
