@@ -34,6 +34,8 @@ Personal tasks, events, calendar and shared work in one app. Recurring schedules
 `Flutter` `Dart` `Firebase` `PostgreSQL`
 
 <a href="https://taskmanger.digital"><picture><source media="(max-width: 600px)" srcset="assets/abtmanager-site-mobile.gif"><img src="assets/abtmanager-site.gif" width="50%" alt="ABTManager website: taskmanger.digital"></picture></a>
+</picture></a><a href="https://github.com/F0RMEY0U/TASKMANAGER_FLUTTERAPP"><picture><source media="(max-width: 600px)" srcset="assets/bc-source-mobile.gif"><img src="assets/bc-source.gif" width="50%" alt="Source code on GitHub"></picture></a>
+
 
 <br>
 
@@ -45,4 +47,4 @@ Workforce, transport and operations app for a staffing agency, on Web, Android a
 
 `Flutter` `Dart` `Node.js` `PostgreSQL`
 
-<a href="https://www.youtube.com/watch?v=0raCr8CzEqo"><picture><source media="(max-width: 600px)" srcset="assets/bc-video-mobile.gif"><img src="assets/bc-video.gif" width="50%" alt="Watch the BC video on YouTube"></picture></a><a href="https://github.com/F0RMEY0U/bcprof"><picture><source media="(max-width: 600px)" srcset="assets/bc-source-mobile.gif"><img src="assets/bc-source.gif" width="50%" alt="BC source code on GitHub"></picture></a>
+<a href="https://www.youtube.com/watch?v=0raCr8CzEqo"><picture><source media="(max-width: 600px)" srcset="assets/bc-video-mobile.gif"><img src="assets/bc-video.gif" width="50%" alt="Watch the BC video on YouTube"></picture></a><a href="https://github.com/F0RMEY0U/bcprof"><picture><source media="(max-width: 600px)" srcset="assets/bc-source-mobile.gif"><img src="assets/bc-source.gif" width="50%" alt="Source code on GitHub"></picture></a>
