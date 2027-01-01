@@ -19,7 +19,7 @@ I'm Mykhailo, a Computer Science graduate. I build mobile products end to end.
 
 AI activity finder that helps people break out of routine. It suggests something to do based on your interests, location and preferences, then lets you save activities and track progress, in several languages and offline.
 
-`Flutter` `Firebase` `AI` `PostgreSQL`
+`Flutter` `Firebase` `AI integration` `PostgreSQL`
 
 <a href="https://play.google.com/store/apps/details?id=app.formeyou.acti"><picture><source media="(max-width: 600px)" srcset="assets/acti-play-mobile.gif"><img src="assets/acti-play.gif" width="50%" alt="Get ACTI on Google Play"></picture></a><a href="https://actii.space"><picture><source media="(max-width: 600px)" srcset="assets/acti-site-mobile.gif"><img src="assets/acti-site.gif" width="50%" alt="ACTI website: actii.space"></picture></a>
 
